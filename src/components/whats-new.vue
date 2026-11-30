@@ -42,6 +42,12 @@ export default defineComponent({
   setup() {
     const releases: Release[] = [
       {
+        date: "December 2026",
+        version: "3.0.9",
+        description: "Maintenance Release",
+        details: ["Technical Improvement: Various package updates"],
+      },
+      {
         date: "August 2026",
         version: "3.0.8",
         description: "Maintenance Release",

@@ -1,6 +1,6 @@
 {
   "name": "listrello3",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "license": "MIT",
   "private": true,
   "author": "Stephen Corbett",
@@ -64,5 +64,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/SteveCorbett/LisTrello"
+  },
+  "allowScripts": {
+    "cypress@16.4.0": true,
+    "fsevents@2.3.3": true
   }
 }
